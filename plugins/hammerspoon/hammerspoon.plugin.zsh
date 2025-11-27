@@ -1,0 +1,1 @@
+alias hme='code ~/.hammerspoon'

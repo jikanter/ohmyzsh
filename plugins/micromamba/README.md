@@ -1,14 +1,14 @@
 # micromamba plugin
 
-This plugin is based on the conda plugin, and just changes the aliases to better fit the 'micromamba'
-command.
+Fork of the conda plugin for use with [micromamba](https://mamba.readthedocs.io/en/latest/user_guide/micromamba.html),
+a conda compatible tiny and fast cli for conda
 
-The conda plugin provides [aliases](#aliases) for `micromamba`, usually installed via [anaconda](https://www.anaconda.com/) or [miniconda](https://docs.conda.io/en/latest/miniconda.html).
+The conda plugin provides [aliases](#aliases) for `conda`, usually installed via [anaconda](https://www.anaconda.com/) or [miniconda](https://docs.conda.io/en/latest/miniconda.html).
 
 To use it, add `conda` to the plugins array in your zshrc file:
 
 ```zsh
-plugins=(... micromamba)
+plugins=(... conda)
 ```
 
 ## Aliases
