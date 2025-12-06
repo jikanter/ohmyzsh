@@ -13,19 +13,21 @@ you would make is not already covered.
 
 <!-- TOC updateonsave:true depthfrom:2 -->
 
-- [Reporting Issues](#reporting-issues)
-  - [You have a problem](#you-have-a-problem)
-  - [You have a suggestion](#you-have-a-suggestion)
-- [Submitting Pull Requests](#submitting-pull-requests)
-  - [Getting started](#getting-started)
-  - [You have a solution](#you-have-a-solution)
-  - [You have an addition](#you-have-an-addition)
-- [A note on AI-assisted contributions](#a-note-on-ai-assisted-contributions)
-- [Use the Search, Luke](#use-the-search-luke)
-- [Commit Guidelines](#commit-guidelines)
-  - [Format](#format)
-  - [Style](#style)
-- [Volunteer](#volunteer)
+- [CONTRIBUTING GUIDELINES](#contributing-guidelines)
+  - [Reporting Issues](#reporting-issues)
+    - [You have a problem](#you-have-a-problem)
+    - [You have a suggestion](#you-have-a-suggestion)
+  - [Submitting Pull Requests](#submitting-pull-requests)
+    - [Getting started](#getting-started)
+    - [You have a solution](#you-have-a-solution)
+    - [You have an addition](#you-have-an-addition)
+    - [New plugin aliases](#new-plugin-aliases)
+  - [A note on AI-assisted contributions](#a-note-on-ai-assisted-contributions)
+  - [Use the Search, Luke](#use-the-search-luke)
+  - [Commit Guidelines](#commit-guidelines)
+    - [Format](#format)
+    - [Style](#style)
+  - [Volunteer](#volunteer)
 
 <!-- /TOC -->
 
@@ -136,7 +138,7 @@ If you used AI tools meaningfully in your contribution (code generation, agentic
 
 **Examples of good disclosure:**
 - "Used ChatGPT to help generate the initial regex pattern for parsing git status output"
-- "Claude assisted with writing the unit tests for this feature"  
+- "Claude assisted with writing the unit tests for this feature"
 - "Generated with Gemini and then reviewed/tested manually"
 - Or simply: "AI-assisted" in your PR description
 
