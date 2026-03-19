@@ -2,7 +2,7 @@
 # Functions
 #
 # timestamp to date Or date to timestamp
-#
+# [2026_03_19]: I renamed this because I am developing a tool named "tt"
 td () {
 	if [[ $1 =~ "-" ]]
 	then
