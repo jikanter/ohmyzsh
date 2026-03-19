@@ -1,9 +1,9 @@
-# 
+#
 # Functions
 #
 # timestamp to date Or date to timestamp
 #
-tt () {
+td () {
 	if [[ $1 =~ "-" ]]
 	then
 		if [[ $1 =~ " " ]]

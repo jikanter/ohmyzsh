@@ -24,7 +24,8 @@ alias ping='ping -c 5'
 alias ping6='ping6 -c 5'
 alias clr='clear; echo Currently logged in on $TTY, as $USERNAME in directory $PWD.'
 alias path='print -l $path'
-alias mkdir='mkdir -pv'
+# don't do this, I have scripts that depend on the empty mkdir
+#alias mkdir='mkdir -pv'
 # get top process eating memory
 alias psmem='ps -e -orss=,args= | sort -b -k1 -nr'
 alias psmem10='ps -e -orss=,args= | sort -b -k1 -nr | head -n 10'
