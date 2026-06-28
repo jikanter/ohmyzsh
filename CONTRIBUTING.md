@@ -138,7 +138,7 @@ If you used AI tools meaningfully in your contribution (code generation, agentic
 
 **Examples of good disclosure:**
 - "Used ChatGPT to help generate the initial regex pattern for parsing git status output"
-- "Claude assisted with writing the unit tests for this feature"
+- "Claude assisted with writing the unit tests for this feature"  
 - "Generated with Gemini and then reviewed/tested manually"
 - Or simply: "AI-assisted" in your PR description
 
